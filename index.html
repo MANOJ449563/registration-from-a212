@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>task-2 Registration from</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Registration from</h2>
+
+<form onsubmit="return validateForm()">
+    
+    <label>Username:</label>
+    <input type="text" id="username">
+    <span id="userError"></span>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+    <span id="passError"></span>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="confirmPassword">
+    <span id="confirmError"></span>
+
+    <label>Email:</label>
+    <input type="text" id="email">
+    <span id="emailError"></span>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile">
+    <span id="mobileError"></span>
+
+    <button  type="submit">
+        <center>Register</center></button>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
